@@ -1,0 +1,12 @@
+[
+  {"model": "shelter.animal", "pk": 1, "fields": {"name": "ბობი", "slug": "bobi", "species": "dog", "age": 3, "color": "ყავისფერი", "is_vaccinated": true, "is_adopted": false}},
+  {"model": "shelter.animal", "pk": 2, "fields": {"name": "მურკა", "slug": "murka", "species": "cat", "age": 2, "color": "ნაცრისფერი", "is_vaccinated": true, "is_adopted": false}},
+  {"model": "shelter.animal", "pk": 3, "fields": {"name": "ჯეკი", "slug": "jeki", "species": "dog", "age": 5, "color": "შავი", "is_vaccinated": false, "is_adopted": false}},
+  {"model": "shelter.animal", "pk": 4, "fields": {"name": "ფიფქია", "slug": "pipkia", "species": "rabbit", "age": 1, "color": "თეთრი", "is_vaccinated": true, "is_adopted": false}},
+  {"model": "shelter.animal", "pk": 5, "fields": {"name": "ლუნა", "slug": "luna", "species": "cat", "age": 4, "color": "შავი", "is_vaccinated": true, "is_adopted": true}},
+  {"model": "shelter.animal", "pk": 6, "fields": {"name": "რექსი", "slug": "reksi", "species": "dog", "age": 7, "color": "ყავისფერი", "is_vaccinated": true, "is_adopted": true}},
+  {"model": "shelter.animal", "pk": 7, "fields": {"name": "კიკო", "slug": "kiko", "species": "parrot", "age": 2, "color": "მწვანე", "is_vaccinated": false, "is_adopted": false}},
+  {"model": "shelter.animal", "pk": 8, "fields": {"name": "თოვლი", "slug": "tovli", "species": "cat", "age": 1, "color": "თეთრი", "is_vaccinated": false, "is_adopted": false}},
+  {"model": "shelter.animal", "pk": 9, "fields": {"name": "ბურთუ", "slug": "burtu", "species": "rabbit", "age": 3, "color": "ნაცრისფერი", "is_vaccinated": true, "is_adopted": true}},
+  {"model": "shelter.animal", "pk": 10, "fields": {"name": "ტომი", "slug": "tomi", "species": "dog", "age": 1, "color": "შავი", "is_vaccinated": true, "is_adopted": false}}
+]
