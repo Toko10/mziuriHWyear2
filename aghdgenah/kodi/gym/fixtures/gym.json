@@ -1,0 +1,15 @@
+[
+  {"model": "gym.coach", "pk": 1, "fields": {"name": "თამარ ხარაიშვილი", "slug": "tamar-kharaishvili", "experience_years": 7}},
+  {"model": "gym.coach", "pk": 2, "fields": {"name": "ირაკლი დოლიძე", "slug": "irakli-dolidze", "experience_years": 4}},
+  {"model": "gym.coach", "pk": 3, "fields": {"name": "ნათია ფანცულაია", "slug": "natia-pantsulaia", "experience_years": 11}},
+  {"model": "gym.session", "pk": 1, "fields": {"name": "იოგა დილით", "slug": "morning-yoga", "coach": 1, "intensity": "low", "price": 25, "minutes": 60, "booked": 15, "capacity": 15, "is_outdoor": true, "start_date": "2027-09-06"}},
+  {"model": "gym.session", "pk": 2, "fields": {"name": "CrossFit Intro", "slug": "crossfit-intro", "coach": 2, "intensity": "high", "price": 70, "minutes": 45, "booked": 10, "capacity": 12, "is_outdoor": false, "start_date": "2027-09-15"}},
+  {"model": "gym.session", "pk": 3, "fields": {"name": "პილატესი", "slug": "pilates", "coach": 1, "intensity": "medium", "price": 40, "minutes": 50, "booked": 14, "capacity": 20, "is_outdoor": false, "start_date": "2027-10-04"}},
+  {"model": "gym.session", "pk": 4, "fields": {"name": "Park Running", "slug": "park-running", "coach": 3, "intensity": "medium", "price": 20, "minutes": 40, "booked": 30, "capacity": 30, "is_outdoor": true, "start_date": "2027-09-20"}},
+  {"model": "gym.session", "pk": 5, "fields": {"name": "ბოქსი დამწყებთათვის", "slug": "boxing-basics", "coach": 2, "intensity": "high", "price": 60, "minutes": 60, "booked": 7, "capacity": 10, "is_outdoor": false, "start_date": "2027-11-02"}},
+  {"model": "gym.session", "pk": 6, "fields": {"name": "სტრეჩინგი", "slug": "stretching", "coach": 1, "intensity": "low", "price": 28, "minutes": 30, "booked": 9, "capacity": 20, "is_outdoor": false, "start_date": "2027-08-25"}},
+  {"model": "gym.session", "pk": 7, "fields": {"name": "Spinning", "slug": "spinning", "coach": 3, "intensity": "high", "price": 50, "minutes": 45, "booked": 16, "capacity": 16, "is_outdoor": false, "start_date": "2027-10-11"}},
+  {"model": "gym.session", "pk": 8, "fields": {"name": "ცურვა", "slug": "swimming", "coach": 3, "intensity": "medium", "price": 80, "minutes": 60, "booked": 11, "capacity": 14, "is_outdoor": false, "start_date": "2027-12-01"}},
+  {"model": "gym.session", "pk": 9, "fields": {"name": "Beach Volleyball", "slug": "beach-volleyball", "coach": 2, "intensity": "medium", "price": 35, "minutes": 90, "booked": 20, "capacity": 24, "is_outdoor": true, "start_date": "2027-07-10"}},
+  {"model": "gym.session", "pk": 10, "fields": {"name": "ფუნქციური ვარჯიში", "slug": "functional-training", "coach": 1, "intensity": "high", "price": 55, "minutes": 50, "booked": 19, "capacity": 25, "is_outdoor": false, "start_date": "2027-09-28"}}
+]

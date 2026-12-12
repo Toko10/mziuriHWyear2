@@ -1,0 +1,24 @@
+N1
+
+filter exclude და orderb_y ახალ querysetს აბრუნებს ამიტომ ჯაჭვი გრძელდება და ერთ queryდ სრულდება.
+filter აბრუნებს ჩანაწერებს რომელიც პირობას აკმაყოფილებს, exclude აბრუნებს ჩანაწერებს რომლებიც პირობას არ აკმაყოფილებენ,
+order_by იმავე ჩანაწერებს დალაგებულს მითითებული ველით. count რიცხვს აბრუნებს, get კი ობიექტს. რიცხვს და model-ის ობიექტს
+filter() მეთოდი არ აქვს, ამიტომ ჯაჭვი იქ წყდება
+
+N2
+ა) Gadget.objects.filter(is_active=True, price__range=(50, 200))
+
+ბ) Gadget.objects.filter(Q(category="accessory") | Q(is_active=False))
+
+გ) Gadget.objects.filter(pk=1, stock__gt=0).update(sold=F("sold") + 1, stock=F("stock") - 1)
+
+N3
+
+Manager არის model-ისა და ბაზის შუამავალი, რომელიც QuerySet-ებს ქმნის.
+filter მისი მეთოდია, ამიტომ Gadget.filter() შეცდომას იძლევა.
+Manager მთელ ცხრილზე მუშაობს, ამიტომ ერთი ობიექტიდან (g.objects) მიუწვდომელია
+და AttributeError-ს გამოიტანს
+
+N4 migrations/ .gitignore-ში იყო, ამიტომ migration ფაილები git-ში არ მოხვდა და სტუდენტის migrate-მა ცხრილი ვერ შექმნა.
+Migration ფაილები ბაზის სტრუქტუეას აღწერს, ამიტომ ყველას უნდა ჰქონდეს. db.sqlite3 კი ლოკალური მონაცემებია, კონფლიქტებს
+იწვევს და git-ში არ უნდა იყოს.
